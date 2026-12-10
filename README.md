@@ -2,7 +2,7 @@
 
 # H.I.M
 
-Men's skincare and haircare website. Concept project adapted by Zyberlane. Inspired by Gireesh Kumar Reddy.
+Men's skincare and haircare website. Adapted by Zyberlane. Inspired by Gireesh Kumar Reddy.
 
 **Live demo:** https://him-website-zyberlane.vercel.app
 
@@ -10,6 +10,6 @@ Men's skincare and haircare website. Concept project adapted by Zyberlane. Inspi
 
 ## About
 
-A multi-page storefront concept: animated hero video, product range carousel, routine builder, ingredient lab, cart and order tracking. Demo only, no real checkout.
+A multi-page storefront: animated hero video, product range carousel, routine builder, ingredient lab, cart and order tracking. Demo only, no real checkout.
 
 Presented by Zyberlane.
